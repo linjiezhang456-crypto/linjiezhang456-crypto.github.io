@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>林杰 · 个人主页</title>
+<meta name="description" content="林杰 — 中国农业大学 具身智能机器人与无人仿生系统研究室。研究方向：人形机器人导航、无人机集群编队、SLAM。">
+<meta property="og:title" content="林杰 · 个人主页">
+<meta property="og:description" content="人形机器人导航 · 无人机集群编队 · SLAM">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🤖%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">中国农业大学 · 具身智能机器人与无人仿生系统研究室</p>
+    <h1>林杰</h1>
+    <p class="tagline">人形机器人导航 · 无人机集群编队 · SLAM</p>
+    <nav class="links">
+      <a href="#research">研究方向</a>
+      <a href="#projects">项目</a>
+      <a href="#publications">论文与专利</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+<section id="research">
+  <h2>研究方向</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>🧭 人形机器人导航</h3>
+      <p>RTK / GNSS + LIO 融合定位、ROS1/ROS2 导航栈、局部规划器与速度执行内环调试。关注长距离定位精度与室内无 RTK 场景。</p>
+    </article>
+    <article class="card">
+      <h3>🚁 无人机集群编队</h3>
+      <p>多领导者编队算法、虚拟闭环 P+V 架构、XGC 地面站仿真与实物实验（UAV / UGV 异构协同）。</p>
+    </article>
+    <article class="card">
+      <h3>🗺️ SLAM 与后端优化</h3>
+      <p>激光-惯性里程计（GLIO）、回环检测与图优化、GNSS 因子在长距离建图中的作用。</p>
+    </article>
+    <article class="card">
+      <h3>🛠️ 机器人软件工程</h3>
+      <p>传感器网络与冷启动流程、日志缓冲与状态机模板、调试记录沉淀与可复用 Skill。</p>
+    </article>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>项目</h2>
+  <ul class="list">
+    <li>
+      <strong>人形机器人导航栈调试</strong>
+      <span>规划器角速度限幅改造、yaw 动态响应分析、速度伺服内环验证</span>
+    </li>
+    <li>
+      <strong>XGC SCI4 虚拟闭环编队实验</strong>
+      <span>V9-sci4 执行层开发，4→2→3→5 编队流程与实跑验证</span>
+    </li>
+    <li>
+      <strong>GLIO 激光惯性里程计</strong>
+      <span>回环接入评估、后端优化与长距离精度验证方案</span>
+    </li>
+    <li>
+      <strong>狗机协同编队</strong>
+      <span>四足机器人与无人机跨域协同，二维码离线识别准备</span>
+    </li>
+  </ul>
+</section>
+
+<section id="publications">
+  <h2>论文与专利</h2>
+  <p class="note">待补充。</p>
+</section>
+
+<section id="contact">
+  <h2>联系</h2>
+  <ul class="contact">
+    <li>📧 邮箱：<em>待补充</em></li>
+    <li>🐙 GitHub：<a href="https://github.com/linjiezhang456-crypto" target="_blank" rel="noopener">github.com/linjiezhang456-crypto</a></li>
+    <li>🎓 学术主页：<em>待补充</em></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>© <span id="year"></span> 林杰 · 由 GitHub Pages 托管</p>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();
+(function(){var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')})();
+function toggleTheme(){var r=document.documentElement;var d=r.getAttribute('data-theme')==='dark';r.setAttribute('data-theme',d?'light':'dark');localStorage.setItem('theme',d?'light':'dark')}
+document.addEventListener('DOMContentLoaded',function(){var b=document.createElement('button');b.className='theme';b.setAttribute('aria-label','切换深浅色');b.textContent='◐';b.onclick=toggleTheme;document.body.appendChild(b)});
+</script>
+</body>
+</html>
